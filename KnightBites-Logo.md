@@ -1,0 +1,1 @@
+This is our app logo, incorporating our school mascot with an eating utensil and our app name.
