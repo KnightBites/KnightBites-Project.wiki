@@ -74,7 +74,7 @@ Comment Text | User's review/comment content.
           * Navigate to a review submission form.
           * Open a modal window for inline review submission.
 * Implementation:
-     * Use an <a> tag or a <button> element with an event handler.
+     * Use an/a tag or button element with an event handler.
 ### 4.3 User Comments
 * Behavior:
      * Dynamically display user-submitted reviews with:
