@@ -75,5 +75,5 @@ This ERD describes the relationships between users, food services workers, cafet
 * Cafeteria → Dish: 0..*
 * Dish → Rating: 0..*
 * Dish → Comment: 0..*
-## Images
+## Image
 ![image](https://github.com/user-attachments/assets/21f1f828-c17e-49ee-9fd9-72140784179c)
