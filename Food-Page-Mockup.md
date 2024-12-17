@@ -82,7 +82,7 @@ Comment Text | User's review/comment content.
           * Star rating
           * Comment text
 * Implementation:
-     * Use a list or container structure (<div>, <ul>, etc.) to render multiple reviews dynamically.
+     * Use a list or container structure (div, ul, etc.) to render multiple reviews dynamically.
      * Fetch reviews from a backend or database.
 
 ## UI/UX Design Guidelines
