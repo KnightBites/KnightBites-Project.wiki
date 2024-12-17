@@ -1,11 +1,109 @@
-<html>
-<body>
-<!--StartFragment--><h2><strong>1. Overview</strong></h2><p>This documentation describes the structure, design elements, and functionality of the <strong>food page mockup</strong> for the <strong>KnightBites</strong> application. The mockup showcases a single dish, user reviews, and interactive features. The page is designed to display information attractively and encourage user engagement through reviews and comments.</p><hr><h2><strong>2. Page Structure</strong></h2><p>The page consists of the following sections:</p><ol><li><strong>Header Section</strong></li><li><strong>Dish Information Section</strong></li><li><strong>Review Call-to-Action Section</strong></li><li><strong>Comments Section</strong></li></ol><hr><h2><strong>3. Detailed Section Breakdown</strong></h2><h3><strong>3.1 Header Section</strong></h3><p>This section provides branding and navigation.</p>
+## 1. Overview
+This documentation describes the structure, design elements, and functionality of the food page mockup for the KnightBites application. The mockup showcases a single dish, user reviews, and interactive features. The page is designed to display information attractively and encourage user engagement through reviews and comments.
+
+## 2. Page Structure
+The page consists of the following sections:
+1. Header Section
+2. Dish Information Section
+3. Review Call-to-Action Section
+4. Comments Section
+
+## 3. Detailed Section Breakdown
+### 3.1 Header Section
+This section provides branding and navigation.
+
+Element | Description -- | -- 
+Title | "KnightBites" displayed in bold, yellow text. 
+Navigation | A yellow back arrow for navigating to the previous page.
+* Styling:
+     * Background Color: Black
+     * Text Color: Yellow (#FFD700)
+     * Font: Bold sans-serif
+### 3.2 Dish Information Section
+This section highlights the featured dish with visual appeal and essential details.
 Element | Description
 -- | --
-Title | "KnightBites" displayed in bold, yellow text.
-Navigation | A yellow back arrow for navigating to the previous page.
+Dish Name | Prominent display of the dish name (e.g., "Hamburger").
+Rating | Visual star representation (5 out of 5 stars).
+Dish Image | High-quality image of the dish, e.g., a burger with fries.
+Description | A short description: "A delicious, cheesy, saucy burger with a long description."
+* Styling:
+     * Dish Name: Large, bold white text.
+     * Rating: Gold/yellow stars.
+     * Description: White text in a smaller, lighter font.
+     * Image: Full-width, centered with rounded corners (optional).
 
-<ul><li><p><strong>Example Content</strong>:</p><ul><li><strong>Username</strong>: "Username"</li><li><strong>Rating</strong>: ★★★★★</li><li><strong>Comment</strong>: "This dish changed my life. It had all the best qualities and I can never go back to any other food."</li></ul></li><li><p><strong>Styling</strong>:</p><ul><li><strong>Username</strong>: Yellow background with bold black text.</li><li><strong>Stars</strong>: Gold/yellow icons.</li><li><strong>Comment</strong>: White text on a maroon background.</li><li><strong>Separator</strong>: A thin yellow line separates comments visually.</li></ul></li></ul><hr><h2><strong>4. Functional Requirements</strong></h2><h3><strong>4.1 Dish Image</strong></h3><ul><li><strong>Behavior</strong>: Display a high-resolution image. The image should be responsive and maintain its aspect ratio.</li><li><strong>Implementation</strong>:<ul><li>Use an <code>&lt;img&gt;</code> tag with a <code>src</code> attribute pointing to the image URL.</li><li>Add <code>alt</code> text for accessibility.</li></ul></li></ul><h3><strong>4.2 Review Button</strong></h3><ul><li><strong>Behavior</strong>:<ul><li>Clicking the button should trigger one of the following:<ul><li>Navigate to a review submission form.</li><li>Open a modal window for inline review submission.</li></ul></li></ul></li><li><strong>Implementation</strong>:<ul><li>Use an <code>&lt;a&gt;</code> tag or a <code>&lt;button&gt;</code> element with an event handler.</li></ul></li></ul><h3><strong>4.3 User Comments</strong></h3><ul><li><strong>Behavior</strong>:<ul><li>Dynamically display user-submitted reviews with:<ul><li>Username</li><li>Star rating</li><li>Comment text</li></ul></li></ul></li><li><strong>Implementation</strong>:<ul><li>Use a list or container structure (<code>&lt;div&gt;</code>, <code>&lt;ul&gt;</code>, etc.) to render multiple reviews dynamically.</li><li>Fetch reviews from a backend or database.</li></ul></li></ul><!--EndFragment-->
-</body>
-</html>
+### 3.3 Review Call-to-Action Section
+This section prompts users to submit a review.
+Element | Description
+-- | --
+Review Button | A bright yellow button with "Review" text.
+* Behavior:
+     * The button is clickable and should navigate to a review submission page or open a review input form (modal or inline).
+* Styling:
+     * Button Background: Yellow (#FFD700).
+     * Button Text: Black, bold text.
+     * Hover Effect: Darker yellow background with a subtle drop shadow.
+
+### 3.4 Comments Section
+This section displays user-submitted reviews and ratings.</p>
+Element | Description
+-- | --
+Username Tag | User's display name highlighted in yellow.
+User Rating | Star rating (5 out of 5 stars displayed visually).
+Comment Text | User's review/comment content.
+* Example Content:
+     * Username: "Username"
+     * Rating: ★★★★★
+     * Comment: "This dish changed my life. It had all the best qualities and I can never go back to any other food."
+* Styling:
+     * Username: Yellow background with bold black text.
+     * Stars: Gold/yellow icons.
+     * Comment: White text on a maroon background.
+     * Separator: A thin yellow line separates comments visually.
+
+## 4. Functional Requirements
+### 4.1 Dish Image
+* Behavior: Display a high-resolution image. The image should be responsive and maintain its aspect ratio.
+* Implementation:
+     * Use an <img> tag with a src attribute pointing to the image URL.
+     * Add alt text for accessibility.
+### 4.2 Review Button
+* Behavior:
+     * Clicking the button should trigger one of the following:
+          * Navigate to a review submission form.
+          * Open a modal window for inline review submission.
+* Implementation:
+     * Use an <a> tag or a <button> element with an event handler.
+### 4.3 User Comments
+* Behavior:
+     * Dynamically display user-submitted reviews with:
+          * Username
+          * Star rating
+          * Comment text
+* Implementation:
+     * Use a list or container structure (<div>, <ul>, etc.) to render multiple reviews dynamically.
+     * Fetch reviews from a backend or database.
+
+## UI/UX Design Guidelines
+* Color Palette:
+     * Black (#000000)
+     * Maroon (#800000)
+     * Yellow (#FFD700)
+     * White (#FFFFFF)
+* Typography:
+     * Use bold, sans-serif fonts for titles and buttons.
+     * Maintain readability with consistent font sizes and weights.
+* Visual Hierarchy:
+     * Dish name and star ratings are most prominent.
+     * Use contrast (yellow buttons on dark backgrounds) to highlight actionable elements.
+* Responsive Design:
+     * Ensure the page adapts to various screen sizes (mobile, tablet, desktop).
+     * Images should scale proportionally without distortion.
+
+## Image
+![image](https://github.com/user-attachments/assets/75e8af51-86ee-4487-a31f-069f7912da08)
+
+
+
+
