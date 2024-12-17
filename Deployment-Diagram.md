@@ -1,7 +1,7 @@
-# Overview
+## Overview
 This architecture diagram outlines the key components and technologies used in the mobile application system, including the mobile client, backend data services, and database storage.
 
-# Components
+## Components
 ### 1. Mobile Client
 * Description: The Mobile Client represents the front-end of the application, where users interact with the system. It is built using React Native within the Expo Environment.
 * Subcomponents:
@@ -51,5 +51,5 @@ This architecture diagram outlines the key components and technologies used in t
 * Database (Data Storage):
      * PostgreSQL
 
-# Image
+## Image
 ![image](https://github.com/user-attachments/assets/ecc1c194-45b0-4d83-a6f9-4e103b88fdd0)
