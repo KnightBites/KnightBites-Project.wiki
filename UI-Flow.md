@@ -83,5 +83,5 @@ The flow between the screens can be summarized as follows:
 5. * Login Screen → Home Screen (on successful login).
 6. * User Profile Screen → Login Screen (via "Log Out").
 
-# Images
+## Image
 ![image_2024-12-16_175037417](https://github.com/user-attachments/assets/a6c1648b-cb77-4673-94ab-ed773718c3ab)
